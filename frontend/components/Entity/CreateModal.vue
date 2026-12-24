@@ -137,10 +137,10 @@
               <p class="font-medium">{{ $t("components.template.form.item_description") }}:</p>
               <p class="ml-2">{{ templateData.defaultDescription }}</p>
             </div>
-            <div v-if="templateData.fields && templateData.fields.length > 0" class="mt-1">
+            <div v-if="uneditableTemplateFields.length" class="mt-1">
               <p class="font-medium">{{ $t("components.template.form.custom_fields") }}:</p>
               <ul class="ml-4 flex list-none flex-col gap-1">
-                <li v-for="field in templateData.fields" :key="field.id">
+                <li v-for="field in uneditableTemplateFields" :key="field.id">
                   <span class="font-medium">{{ field.name }}:</span>
                   <span> {{ field.textValue || $t("components.template.empty_value") }}</span>
                 </li>
@@ -196,6 +196,14 @@
         :max-length="1000"
       />
       <TagSelector v-model="form.tags" :tags="tags ?? []" />
+      <Suspense v-if="templateData && editableTemplateFields.length">
+        <TemplateFields
+          :key="templateData.id"
+          ref="templateFieldInputs"
+          :fields="editableTemplateFields"
+          :imported-fields="form.fields"
+        />
+      </Suspense>
       <PhotoUploader
         :label="
           $t('components.entity.create_modal.entity_photo', {
@@ -263,6 +271,7 @@
   import { useDialog, useDialogHotkey } from "~/components/ui/dialog-provider";
   import TagSelector from "~/components/Tag/Selector.vue";
   import ItemSelector from "~/components/Item/Selector.vue";
+  import TemplateFields from "~/components/Entity/TemplateFields.vue";
   import TemplateSelector from "~/components/Template/Selector.vue";
   import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "~/components/ui/tooltip";
   import LocationSelector from "~/components/Location/Selector.vue";
@@ -418,6 +427,13 @@
   const focused = ref(false);
   const selectedTemplate = ref<EntityTemplateSummary | null>(null);
   const templateData = ref<EntityTemplateOut | null>(null);
+  const editableTemplateFields = computed(
+    () => templateData.value?.fields?.filter(field => field.type === "text") ?? []
+  );
+  const uneditableTemplateFields = computed(
+    () => templateData.value?.fields?.filter(field => field.type !== "text") ?? []
+  );
+  const templateFieldInputs = useTemplateRef<{ ready: boolean; getFields(): EntityFieldData[] }>("templateFieldInputs");
   // Tracks whether the current template was chosen explicitly by the user (vs.
   // auto-applied from an entity type's default template). User selections win.
   const templateUserSelected = ref(false);
@@ -547,6 +563,7 @@
     () =>
       templateLoading.value ||
       initializingParent.value ||
+      (editableTemplateFields.value.length > 0 && !templateFieldInputs.value?.ready) ||
       (!!form.parentId && !selectedEntityType.value?.isLocation && inheritedLocation.value?.parentId !== form.parentId)
   );
 
@@ -795,7 +812,7 @@
         description: form.description,
         manufacturer: form.manufacturer,
         modelNumber: form.modelNumber,
-        fields: form.fields,
+        fields: templateFieldInputs.value?.getFields() ?? form.fields,
         parentId: parentId as string,
         locationId: locationOverride,
         tagIds: form.tags,

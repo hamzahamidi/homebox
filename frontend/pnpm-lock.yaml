@@ -87,6 +87,15 @@ importers:
       '@tanstack/vue-table':
         specifier: ^8.21.3
         version: 8.21.3(vue@3.5.47(typescript@5.9.2))
+      '@texaryn/core':
+        specifier: 1.1.2
+        version: 1.1.2
+      '@texaryn/schema-json':
+        specifier: 1.0.7
+        version: 1.0.7
+      '@texaryn/vue':
+        specifier: 0.8.3
+        version: 0.8.3(vue@3.5.47(typescript@5.9.2))
       '@vuepic/vue-datepicker':
         specifier: ^11.0.3
         version: 11.0.3(vue@3.5.47(typescript@5.9.2))
@@ -1236,6 +1245,14 @@ packages:
   '@humanwhocodes/retry@0.4.3':
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
+
+  '@hyperjump/json-schema-formats@1.2.1':
+    resolution: {integrity: sha512-c3U+vpvNPMLC4e/zKPnESHu7vIj75i5EcMkgqs5hAsUoEwwr5XKCbVDSq38KbUeiXaVzrGibyJJZCX04aDDKbw==}
+    engines: {node: '>=22.12.0 <23 || >=24.0.0'}
+
+  '@hyperjump/uri@2.0.3':
+    resolution: {integrity: sha512-9/drVNQQXOCgoCkWStjxokbOSe7sQhlGga1kRKG4nnTBtjEIr4grITLIOn+9bqCCwuyB8SqNgK437emEuuJRcw==}
+    engines: {node: '>=22.1'}
 
   '@iconify-json/mdi@1.2.3':
     resolution: {integrity: sha512-O3cLwbDOK7NNDf2ihaQOH5F9JglnulNDFV7WprU2dSoZu3h3cWH//h74uQAB87brHmvFVxIOkuBX2sZSzYhScg==}
@@ -2449,6 +2466,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@sagold/json-pointer@7.2.1':
+    resolution: {integrity: sha512-8EX4r5Royl5M3qNPTh5W5njdOtRqbWgQfVv26DbzjGj2/55b60EqvbiqUIglzw7fADfY/Io6jDJxGNJHmC+g8g==}
+
   '@sindresorhus/base62@1.0.0':
     resolution: {integrity: sha512-TeheYy0ILzBEI/CO55CP6zJCSdSWeRtGnHy8U8dWSUH4I68iqTsy7HkMktR4xakThc9jotkPQUXT4ITdbV7cHA==}
     engines: {node: '>=18'}
@@ -2508,6 +2528,20 @@ packages:
     resolution: {integrity: sha512-AG8sI+6nfrDvN6ixuHJL9LaJTf3//0V5VITZYW3UOaIuSVexnEzsbMu4LH/JhMfRTxwhUXPnLqkl1DlzkZbRtg==}
     peerDependencies:
       vue: ^2.7.0 || ^3.0.0
+
+  '@texaryn/core@1.1.2':
+    resolution: {integrity: sha512-BbQpJZFTyR5G8Zl83YDMjieE/4p8P4oxVrxbr4fymewz+16NSa2Kyc/j3he3c2j3AMGrODQtgjigAtCyS7Dj0w==}
+
+  '@texaryn/json-schema-library@11.6.6':
+    resolution: {integrity: sha512-JyKjyb8IaYkmQlbxYBJxi3CsZtAiXTyN/0bIxCHnBQ0YOOyTp3/8Jb1SJMn/S5/N7kuMl5gDxK1QMD1wE4WSsw==}
+
+  '@texaryn/schema-json@1.0.7':
+    resolution: {integrity: sha512-+uoDnXUUS6aLuM8YLjT6pSRhATafl6LyKRg/1h2trIFIuAA5MO0xEZ38Ni1DYXpmkrFTLfAIsQcu+l8+DY/oGw==}
+
+  '@texaryn/vue@0.8.3':
+    resolution: {integrity: sha512-L+B7VgP/yLtkWoQW4Umj2E5ycx2vl+bbeTqUwtHQpt+zMT6EE+HqTSllgLgv07Qdd85U4HW4MvBEmYTCtqt25Q==}
+    peerDependencies:
+      vue: '>=3.5.0'
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     resolution: {integrity: sha512-/67zpWDBLV+oYAEL682s1ktXL0HgqX76f6gaVGkGnVZlBbm1zd0v4Bz8MFF2GGhoX9rvfq3KSQHubFHwa6w6/Q==}
@@ -4090,6 +4124,9 @@ packages:
     resolution: {integrity: sha512-NalYDc3eifTl1C33zryQwpH6+XA/2ClxQrH9vkASkZw3tbkRmorpikhYMmxhUTmi7O3e9ODz0vOT8qfaCh9IVA==}
     engines: {node: '>=20.0.0'}
 
+  fast-copy@4.3.6:
+    resolution: {integrity: sha512-UDQSUJ1QUNrRawylqk5DRqWXl32Qb+ZtyWbbefQBTrIeX3MoqPkxEFEyfHu24+dCof2BOYJBdYCRywwHqx2/sg==}
+
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
@@ -4117,6 +4154,9 @@ packages:
 
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
+
+  fast-uri@4.2.4:
+    resolution: {integrity: sha512-ARrctoImibWG27hlPe0Gc93d6HwZBYipqd9QhnXyYzS101vKmqx2J/1R8kzhnnYTph0umtJqu9rqIuYtVDaAOg==}
 
   fast-wrap-ansi@0.2.2:
     resolution: {integrity: sha512-7F2Fl+TjRSenLqlU3UjSH0iyqopqoZIu7eZVpEirP2g1GtWa2G/ecEmBdgz31+Mxr+ELclgg6sokpSFIQiZ02Q==}
@@ -4447,6 +4487,10 @@ packages:
   identifier-regex@1.1.0:
     resolution: {integrity: sha512-SLX4H/vtcYlYnL7XqnuJKHU7Z8517TgsW9nmQiGOgMCjQ8V/deLYu6bEmbGoXe7WMMhc9+EUGyFFneHja8KabA==}
     engines: {node: '>=18'}
+
+  idn-hostname@16.0.4:
+    resolution: {integrity: sha512-U+LwefPYZbZyZQcRryjB4rNKkrK7ylbYkKFU2NnaQKjIw466vqDWnxaLa62rCG++Iv8NAm8emnn1NZScKjPTIw==}
+    engines: {node: '>=22.12.0 <23 || >=24.0.0'}
 
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
@@ -6699,6 +6743,9 @@ packages:
     resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
     hasBin: true
 
+  valid-url@1.0.9:
+    resolution: {integrity: sha512-QQDsV8OnSf5Uc30CKSwG9lnhMPe6exHtTXLRYX8uMwKENy640pU+2BgBL0LRbDh/eYRahNCS7aewCx0wf3NYVA==}
+
   vary@1.1.2:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
@@ -8318,6 +8365,13 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
+  '@hyperjump/json-schema-formats@1.2.1':
+    dependencies:
+      '@hyperjump/uri': 2.0.3
+      idn-hostname: 16.0.4
+
+  '@hyperjump/uri@2.0.3': {}
+
   '@iconify-json/mdi@1.2.3':
     dependencies:
       '@iconify/types': 2.0.0
@@ -9746,6 +9800,8 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.70.2':
     optional: true
 
+  '@sagold/json-pointer@7.2.1': {}
+
   '@sindresorhus/base62@1.0.0': {}
 
   '@sindresorhus/is@7.2.0': {}
@@ -9796,6 +9852,31 @@ snapshots:
   '@tanstack/vue-virtual@3.13.39(vue@3.5.47(typescript@5.9.2))':
     dependencies:
       '@tanstack/virtual-core': 3.17.11
+      vue: 3.5.47(typescript@5.9.2)
+
+  '@texaryn/core@1.1.2': {}
+
+  '@texaryn/json-schema-library@11.6.6':
+    dependencies:
+      '@hyperjump/json-schema-formats': 1.2.1
+      '@sagold/json-pointer': 7.2.1
+      fast-copy: 4.3.6
+      fast-deep-equal: 3.1.3
+      fast-uri: 4.2.4
+      valid-url: 1.0.9
+
+  '@texaryn/schema-json@1.0.7':
+    dependencies:
+      '@sagold/json-pointer': 7.2.1
+      '@texaryn/core': 1.1.2
+      '@texaryn/json-schema-library': 11.6.6
+      fast-copy: 4.3.6
+      fast-deep-equal: 3.1.3
+      valid-url: 1.0.9
+
+  '@texaryn/vue@0.8.3(vue@3.5.47(typescript@5.9.2))':
+    dependencies:
+      '@texaryn/core': 1.1.2
       vue: 3.5.47(typescript@5.9.2)
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
@@ -11618,6 +11699,8 @@ snapshots:
       - supports-color
       - utf-8-validate
 
+  fast-copy@4.3.6: {}
+
   fast-deep-equal@3.1.3: {}
 
   fast-diff@1.3.0: {}
@@ -11643,6 +11726,8 @@ snapshots:
       fast-string-truncated-width: 3.0.3
 
   fast-uri@3.1.9: {}
+
+  fast-uri@4.2.4: {}
 
   fast-wrap-ansi@0.2.2:
     dependencies:
@@ -11975,6 +12060,10 @@ snapshots:
   identifier-regex@1.1.0:
     dependencies:
       reserved-identifiers: 1.2.0
+
+  idn-hostname@16.0.4:
+    dependencies:
+      punycode: 2.3.1
 
   ieee754@1.2.1: {}
 
@@ -14670,6 +14759,8 @@ snapshots:
 
   uuid@11.1.1:
     optional: true
+
+  valid-url@1.0.9: {}
 
   vary@1.1.2: {}
 
